@@ -1,0 +1,65 @@
+_wandb:
+    value:
+        cli_version: 0.26.1
+        e:
+            l3de63yca8cjp8hkr66zsotv8z6j2o2u:
+                codePath: hey!i\pipeline\03_clustering.py
+                codePathLocal: 03_clustering.py
+                cpu_count: 4
+                cpu_count_logical: 8
+                disk:
+                    /:
+                        total: "248924598272"
+                        used: "248077099008"
+                email: pablo.dessens@cetys.edu.mx
+                executable: C:\Users\Hp\Desktop\hey!i\venv\Scripts\python.exe
+                git:
+                    commit: e165472f51e9585cacff96bba403801ac9b4caf4
+                    remote: https://github.com/Rugroso/EstudIA.git
+                host: DESKTOP-5KM8SIV
+                memory:
+                    total: "17015459840"
+                os: Windows-10-10.0.26200-SP0
+                program: C:\Users\Hp\Desktop\hey!i\pipeline\03_clustering.py
+                python: CPython 3.10.0
+                root: C:\Users\Hp\Desktop\hey!i\pipeline
+                startedAt: "2026-04-25T23:53:14.524330Z"
+                writerId: l3de63yca8cjp8hkr66zsotv8z6j2o2u
+        m: []
+        python_version: 3.10.0
+        t:
+            "1":
+                - 5
+                - 53
+            "2":
+                - 5
+                - 53
+            "3":
+                - 2
+                - 13
+                - 16
+            "4": 3.10.0
+            "5": 0.26.1
+            "8":
+                - 2
+                - 3
+            "12": 0.26.1
+            "13": windows-amd64
+kmeans_init:
+    value: k-means++
+kmeans_max_iter:
+    value: 500
+kmeans_n_init:
+    value: 20
+n_clusters:
+    value: 7
+n_features:
+    value: 64
+n_usuarios:
+    value: 15025
+random_seed:
+    value: 42
+sbert_model:
+    value: paraphrase-multilingual-mpnet-base-v2
+sbert_pca_components:
+    value: 8

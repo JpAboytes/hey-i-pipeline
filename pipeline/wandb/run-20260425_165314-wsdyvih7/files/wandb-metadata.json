@@ -1,0 +1,28 @@
+{
+  "os":  "Windows-10-10.0.26200-SP0",
+  "python":  "CPython 3.10.0",
+  "startedAt":  "2026-04-25T23:53:14.524330Z",
+  "program":  "C:\\Users\\Hp\\Desktop\\hey!i\\pipeline\\03_clustering.py",
+  "codePath":  "hey!i\\pipeline\\03_clustering.py",
+  "codePathLocal":  "03_clustering.py",
+  "git":  {
+    "remote":  "https://github.com/Rugroso/EstudIA.git",
+    "commit":  "e165472f51e9585cacff96bba403801ac9b4caf4"
+  },
+  "email":  "pablo.dessens@cetys.edu.mx",
+  "root":  "C:\\Users\\Hp\\Desktop\\hey!i\\pipeline",
+  "host":  "DESKTOP-5KM8SIV",
+  "executable":  "C:\\Users\\Hp\\Desktop\\hey!i\\venv\\Scripts\\python.exe",
+  "cpu_count":  4,
+  "cpu_count_logical":  8,
+  "disk":  {
+    "/":  {
+      "total":  "248924598272",
+      "used":  "248077099008"
+    }
+  },
+  "memory":  {
+    "total":  "17015459840"
+  },
+  "writerId":  "l3de63yca8cjp8hkr66zsotv8z6j2o2u"
+}

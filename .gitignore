@@ -1,0 +1,15 @@
+data/
+.env
+
+artifacts/
+
+# python
+venv/
+__pycache__/
+*.pyc
+
+# outputs intermedios
+outputs/
+
+pipeline/04_insights.py
+pipeline/05_api.py
